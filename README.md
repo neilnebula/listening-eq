@@ -1,43 +1,55 @@
 # Listening EQ
 
-An equaliser with a compressor and limiter that works on all the sound from your PC or phone, whichever app is playing. It's for listening to music, not for mixing it. If you don't want to set it up by hand, play a song and press Analyze. The app listens for 15 seconds and tunes itself to that song.
+Put on a song you know well, press Analyze, and leave it playing for fifteen seconds. Listening EQ hears how much bass, voice and treble the recording has, compares that with how released music is usually balanced, and adjusts the sound to suit the song and the taste you described when you first opened the app. If you would sooner do it by hand, the whole equaliser is there to play with, along with a compressor that evens out loud and quiet passages and a limiter that catches the peaks. It works on the sound of the whole PC or phone, so Spotify, YouTube and a film all pass through it.
 
-<img src="images/windows.png" alt="Listening EQ on Windows" width="620"> <img src="images/android.png" alt="Listening EQ on Android" width="190">
+<img src="images/windows.png" alt="Listening EQ on Windows after tuning itself to a song" width="620"> <img src="images/android.png" alt="Listening EQ on Android while it listens to a song" width="190">
 
-## Download
+## Download the latest version for Windows or Android
 
-- Windows, 64-bit: [ListeningEQ-Windows.msi](https://github.com/neilnebula/listening-eq/releases/latest/download/ListeningEQ-Windows.msi)
-- Android 9 or newer: [ListeningEQ-Android.apk](https://github.com/neilnebula/listening-eq/releases/latest/download/ListeningEQ-Android.apk)
+| Your device | File |
+|---|---|
+| Windows, 64-bit | [ListeningEQ-Windows.msi](https://github.com/neilnebula/listening-eq/releases/latest/download/ListeningEQ-Windows.msi) |
+| Android 9 or newer | [ListeningEQ-Android.apk](https://github.com/neilnebula/listening-eq/releases/latest/download/ListeningEQ-Android.apk) |
 
-You don't need a GitHub account. This is an early test version that has only run on a few devices, so some things may not work on yours. Turn your volume down before you switch it on for the first time.
+*Both files are free to download without a GitHub account.*
 
-## Windows
+This is an early test version that has run on only a handful of devices, and yours may well be the first of its kind to try it. Turn the volume down before you switch the app on for the first time, then bring it back up once you can hear that everything is behaving.
 
-Something to know before you install: the setup turns off a Windows security check. Windows normally only loads audio plug-ins signed by Microsoft, and the one in this app isn't. With the check off (the setting is called `DisableProtectedAudioDG`), other unsigned audio plug-ins can load too, if a program with administrator rights installs them. You can turn the check back on by removing the app as described below. Don't install this on a work or school PC.
+## What the Windows setup changes on your PC
 
-1. Open the `.msi` file.
-2. If you see "Windows protected your PC", that's because Windows doesn't know the publisher. Click More info, then Run anyway.
-3. Open Listening EQ, press Set up and approve the administrator prompt. Your sound will cut out for a moment.
-4. Restart the PC if the app asks you to.
+Windows is particular about what it lets near its sound system, and by default it only loads audio plug-ins that Microsoft has signed. Listening EQ needs a plug-in there to reach the sound of every app, and ours has no such signature, so the setup turns that check off (the setting is called `DisableProtectedAudioDG`). It works a little like leaving a door unlocked: while the check is off, other unsigned audio plug-ins can load as well, if a program with administrator rights installs them. Removing the app in the way described below turns the check back on. If the PC belongs to your work or school, please don't install Listening EQ on it.
 
-If Spotify sounds the same with the EQ on, turn off Exclusive mode in Spotify's playback settings. Exclusive mode skips the EQ in any app that uses it.
+> **Before you install:** the setup needs administrator approval and turns off Windows' signature check for audio plug-ins until you press Remove from Windows.
 
-To uninstall, first open Settings in Listening EQ (the gear) and press Remove from Windows. That takes the plug-in out and restores the Windows settings, security check included. Then uninstall the app as usual. If you've already uninstalled it, look for "Listening EQ audio plug-in" in Installed apps and remove that too.
+## How to install Listening EQ on Windows
 
-## Android
+1. Download the `.msi` file and open it.
+2. Windows will probably say "Windows protected your PC", which it does when it doesn't recognise the publisher of an app. If you are happy to go on, click More info and then Run anyway.
+3. Open Listening EQ, press Set up and approve the administrator prompt. The sound will drop out for a moment while Windows takes in the plug-in.
+4. If the app asks for a restart, restart the PC and open Listening EQ again.
 
-1. Open the `.apk` file on your phone.
-2. Android will warn you about installing from an unknown source. Allow it for the browser or file app you're using. Play Protect may warn you as well.
-3. Put some music on, open Settings in Listening EQ (the gear) and tap "Test: 10 seconds of phone-call sound". The music should sound like a phone call for ten seconds.
+If Spotify sounds the same whether the EQ is on or off, look for Exclusive mode in its playback settings and turn it off, because an app playing in that mode sends its sound past the EQ.
 
-If the test changes nothing, close any other EQ app, set Phone sound to Per app in Settings, and restart playback in your music app.
+## How to remove it and turn the Windows check back on
 
-The app asks for microphone permission when you use Analyze or the live display, because Android doesn't let an app see the playing sound without it. It doesn't record or keep anything, and the EQ itself works if you say no.
+Open Settings in Listening EQ (the gear) and press Remove from Windows, which takes the plug-in out and puts the Windows settings back as they were, signature check included. After that you can uninstall the app like any other. The order matters, because uninstalling the app first can leave the plug-in behind; if that has already happened, find "Listening EQ audio plug-in" in Installed apps and remove it there.
 
-## Updating
+## How to install Listening EQ on Android and test it
 
-Install the new version over the old one and your presets stay. On Windows, press Update if the app asks.
+1. Download the `.apk` file on your phone and open it.
+2. Android will warn you that the app comes from an unknown source, and Play Protect may add a warning of its own. To go on, allow installs from the browser or file app you are using.
+3. Play some music, open Settings in Listening EQ (the gear) and tap "Test: 10 seconds of phone-call sound".
 
-## Feedback
+For those ten seconds your music should sound as if someone were playing it to you down a telephone, which is unpleasant but proves that the app can reach the sound on your phone. If nothing changes, close any other EQ app, since only one can be in control at a time, then set Phone sound to Per app in Settings and restart playback in your music app.
 
-Send it to whoever gave you this link, or [open an issue](https://github.com/neilnebula/listening-eq/issues) if you have a GitHub account. Say which phone or Windows version you have and what you listen on.
+## Why the Android app asks for the microphone
+
+Android files the sound your phone is playing under the same permission as the microphone, so an app that wants to see the music has to ask for both. Listening EQ uses it for Analyze and for the live display, and it doesn't record or keep anything. If you say no, the EQ itself still works.
+
+## Updates keep your presets
+
+Install a new version over the old one and your presets stay where they are. On Windows the app may then ask to update its plug-in as well, in which case press Update and expect the sound to pause briefly.
+
+## Tell us how it sounds on your device
+
+Send your impressions to whoever gave you this link, or [open an issue on GitHub](https://github.com/neilnebula/listening-eq/issues) if you have an account. It helps a great deal to know which phone or version of Windows you have, and what you were listening through.
